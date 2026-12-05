@@ -5,13 +5,18 @@ title: Samarthi Lahiri
 # Samarthi Lahiri
 <br>
 ## About
-Currently working as an AI Engineer@[Solutionec](https://www.solutionec.com).
-A Software Systems post-graduate from BITS Pilani, I am obsessed with graphics programming and competitive coding.  
+Currently working as an AI Engineer(SDE2)@[TailoredAI](https://www.tailoredai.co/).
+A Software Systems post-graduate from BITS Pilani, I love systems programming.  
 
 ## Projects 
 - [Ray Tracer](https://github.com/Samarthi/ray_tracer) <br>
 A toy ray tracer written in C++ that can only handle spheres, for now.<br> 
 <img src="assets/sphere.png" width="200" height="200">
+- [UI Layout Engine](https://codeberg.org/Samarthi/layout_library) <br>
+An immediate mode UI layout engine written in Odin. <br>
+<img src="https://codeberg.org/Samarthi/layout_library/src/branch/master/assets/demo_gif/demo.gif" width="800" height="800">
+- [SDR Assistant](https://sdr-assistant.github.io)<br>
+An AI assistant for SDRs that helps with target research and outreach drafting.
 
 ## Competitive Coding Profiles
 - [Codeforces](https://codeforces.com/profile/Samarthi)
