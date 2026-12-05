@@ -10,16 +10,19 @@ Currently working as an AI Engineer(SDE2)@[TailoredAI](https://www.tailoredai.co
 A Software Systems post-graduate from BITS Pilani, I love systems programming.  
 
 ## Projects 
-- [Ray Tracer](https://github.com/Samarthi/ray_tracer) <br>
-A toy ray tracer written in C++ that can only handle spheres, for now.<br> 
-<img src="assets/sphere.png" width="300" height="300">
+- [Ray Tracer](https://github.com/Samarthi/ray_tracer)
+A toy ray tracer written in C++ that can only handle spheres, for now.
 
-- [UI Layout Engine](https://codeberg.org/Samarthi/layout_library) <br>
+<img src="assets/sphere.png" width="300" height="300">  
+
+
+- [UI Layout Engine](https://codeberg.org/Samarthi/layout_library)
 An immediate mode UI layout engine written in Odin.
 
 <img src="https://codeberg.org/Samarthi/layout_library/raw/branch/master/assets/demo_gif/demo.gif" width="600" height="400">  
 
-- [SDR Assistant](https://sdr-assistant.github.io)<br>
+  
+- [SDR Assistant](https://sdr-assistant.github.io)
 An AI assistant for SDRs that helps with target research and outreach drafting.
 
 ## Competitive Coding Profiles
