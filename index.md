@@ -7,6 +7,9 @@ title: Personal Site
 
 Currently working as an AI Engineer(SDE2)@[TailoredAI](https://www.tailoredai.co/).
 A Software Systems post-graduate from BITS Pilani, I love systems programming.  
+  
+
+You can find my resume [here](https://github.com/Samarthi/Samarthi/blob/main/samarthi_lahiri_resume.pdf).
 
 ## Projects 
 - [Ray Tracer](https://github.com/Samarthi/ray_tracer)
