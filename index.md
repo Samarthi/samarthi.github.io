@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Samarthi Lahiri
+title: Personal Site
 ---
 # Samarthi Lahiri
 <br>
