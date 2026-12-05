@@ -11,6 +11,8 @@ A Software Systems post-graduate from BITS Pilani, I love systems programming.
 
 ## Projects 
 - [Ray Tracer](https://github.com/Samarthi/ray_tracer)
+
+  
 A toy ray tracer written in C++ that can only handle spheres, for now.
 
 <img src="assets/sphere.png" width="300" height="300">  
