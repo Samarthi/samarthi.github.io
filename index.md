@@ -19,7 +19,7 @@ A toy ray tracer written in C++ that can only handle spheres, for now.
 - [UI Layout Engine](https://codeberg.org/Samarthi/layout_library)
 An immediate mode UI layout engine written in Odin.
 
-<img src="https://codeberg.org/Samarthi/layout_library/raw/branch/master/assets/demo_gif/demo.gif" width="600" height="400">  
+<img src="https://codeberg.org/Samarthi/layout_library/raw/branch/master/assets/demo_gif/demo.gif" width="700" height="400">  
 
   
 - [SDR Assistant](https://sdr-assistant.github.io)
