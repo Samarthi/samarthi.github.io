@@ -2,8 +2,7 @@
 layout: default
 title: Personal Site
 ---
-# Samarthi Lahiri
-<br>
+
 ## About
 
 Currently working as an AI Engineer(SDE2)@[TailoredAI](https://www.tailoredai.co/).
